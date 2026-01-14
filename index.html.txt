@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>O-FLOW Marketing Digital</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{color:#ffffff;background:#061a33}
+header{
+position:fixed;top:0;width:100%;z-index:1000;
+display:flex;justify-content:space-between;align-items:center;
+padding:28px 50px;
+background:#061a33; /* bleu foncé */
+box-shadow:0 8px 30px rgba(0,0,0,.4)
+}
+.logo-box{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.logo-title{font-weight:900;font-size:30px;letter-spacing:1.5px;color:#ffffff;line-height:1.2;text-transform:uppercase;white-space:nowrap}
+
+
+
+.logo-tagline{font-size:14px;color:#7fb3ff;font-weight:500}
+.logo{height:60px}
+nav a{margin:0 18px;text-decoration:none;color:#ffffff;font-weight:600;font-size:15px;position:relative}
+nav a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#4da3ff;transition:.3s}
+nav a:hover::after{width:100%}
+nav a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#0a4cff;transition:.3s}
+nav a:hover::after{width:100%}
+.burger{display:none;font-size:28px;cursor:pointer}
+.mobile-menu{display:none;flex-direction:column;position:fixed;top:70px;width:100%;background:#0b2a4a;text-align:center}
+.mobile-menu a{padding:15px;border-bottom:1px solid rgba(255,255,255,.15);text-decoration:none;color:#ffffff}
+.hero{margin-top:120px;height:100vh;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;padding:0 40px;color:#fff}
+.hero h1{font-size:46px;margin-bottom:20px}
+.hero p{max-width:600px;margin-bottom:30px}
+.btn{padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:600}
+.primary{background:#0a4cff;color:#fff}
+section{padding:140px 40px;background:#061a33;scroll-margin-top:120px}
+.center{text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:50px}
+.card{background:#0b2a4a;padding:40px;border-radius:20px;color:#ffffff}
+footer{background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80') center/cover;color:#c9d9ff;text-align:center;padding:80px 40px}
+@media(max-width:768px){nav{display:none}.burger{display:block}.hero h1{font-size:32px}section{padding:70px 20px}}
+@keyframes fadeUp{0%{opacity:0;transform:translateY(30px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes fadeLeft{0%{opacity:0;transform:translateX(-40px)}100%{opacity:1;transform:translateX(0)}}
+@keyframes zoomIn{0%{opacity:0;transform:scale(.9)}100%{opacity:1;tra
+nsform:scale(1)}}
+
+.animate-hero h1{animation:fadeUp 1s ease forwards}
+.animate-hero p{animation:fadeUp 1.2s ease forwards}
+.animate-hero a{animation:fadeUp 1.4s ease forwards}
+
+.reveal{opacity:0}
+.reveal.active{animation:fadeUp 1s ease forwards}
+.reveal-left.active{animation:fadeLeft 1s ease forwards}
+.reveal-zoom.active{animation:zoomIn .8s ease forwards}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-box" style="flex-direction:row;align-items:center;gap:14px;position:relative">
+    <img src="MARKET PLACE.jpg" class="logo" alt="O-FLOW Logo" style="height:50px;opacity:0.35">
+    <div class="logo-title" style="font-size:26px">O-FLOW MARKETING DIGITAL</div>
+  </div>
+
+  <nav>
+    <a href="#vision">Analyse</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="burger" onclick="toggleMenu()">☰</div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#accueil" onclick="toggleMenu()">Accueil</a>
+  <a href="#vision" onclick="toggleMenu()">Analyse</a>
+  <a href="#solutions" onclick="toggleMenu()">Solutions</a>
+  <a href="#apropos" onclick="toggleMenu()">À propos</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+<section class="hero animate-hero" id="accueil">
+  <div>
+    <p style="font-size:20px;max-width:700px">Agence de performance et de croissance orientée résultats.</p>
+    <a href="#contact" class="btn primary">Nous contacter</a>
+  </div>
+</section>
+
+<section class="center reveal" id="vision" style="background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80') center/cover">
+  <h2>Architecture de croissance & performance marketing</h2>
+  <p style="max-width:800px;margin:20px auto 0;color:#c9d9ff">
+    Nous concevons des systèmes marketing structurés, mesurables et rentables pour transformer la visibilité en résultats concrets.
+  </p>
+</section>
+<section id="solutions" class="center reveal" style="background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1600&q=80') center/cover">
+  <h2>Nos Piliers</h2>
+  <div class="cards">
+    <div class="card"><h3>DIGITAL</h3><p>Publicité et visibilité orientées résultats.</p></div>
+    <div class="card"><h3>OFFLINE</h3><p>Identité de marque et supports professionnels.</p></div>
+    <div class="card"><h3>VENTE</h3><p>Transformation de l’audience en revenus.</p></div>
+  </div>
+</section>
+<section id="apropos" class="center reveal" style="background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80') center/cover">
+  <h2>À propos</h2>
+  <p style="max-width:800px;margin:20px auto 0;color:#c9d9ff">
+    O-FLOW est une agence spécialisée dans la croissance, la performance marketing et la rentabilité des entreprises.
+  </p>
+</section>
+<section id="contact" class="center reveal" style="background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1600&q=80') center/cover">
+  <h2>Contact</h2>
+  <p>Pour toute demande, retrouvez-nous via les canaux ci-dessous.</p>
+</section>
+<footer>
+  <div class="cards">
+    <div class="card">
+      <h3>📞 Téléphone</h3>
+      <p>+226 54 26 69 40</p>
+    </div>
+    <div class="card">
+      <h3><i class="fa-brands fa-whatsapp" style="color:#25D366;font-size:28px"></i><br>WhatsApp</h3>
+      <p>+226 58 16 25 67</p>
+    </div>
+    <div class="card">
+      <h3><i class="fa-brands fa-facebook" style="color:#1877F2;font-size:28px"></i><br>Facebook</h3>
+      <p>O-FLOW Marketing Digital</p>
+    </div>
+  </div>
+  <div style="margin-top:30px;font-size:14px">
+    © 2026 O-FLOW Marketing Digital – De la visibilité à la rentabilité
+  </div>
+</footer>
+<script>
+function toggleMenu(){const m=document.getElementById('mobileMenu');m.style.display=m.style.display==='flex'?'none':'flex'}
+
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+  reveals.forEach(el=>{
+    const top=el.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){el.classList.add('active')}
+  })
+});
+</script>
+</body>
+</html>
